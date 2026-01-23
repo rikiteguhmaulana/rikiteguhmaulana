@@ -16,6 +16,7 @@ Saya adalah pengembang perangkat lunak yang berfokus pada **Pemrograman Web (Ful
 * **Interests:** AI Systems, IoT Integration, Web Security.
 
 ### 🌐 Let's Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](URL_LINKEDIN_ANDA_DISINI)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rikiteguh.m22@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/rikiitm_/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@RikiTM)
