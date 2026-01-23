@@ -1,13 +1,22 @@
-Halo! Saya Riki Teguh Maulana 
-- Mahasiswa Ilmu Komputer di Universitas Majalengka. Fokus pada Pengembangan Perangkat Lunak, Pemrograman Web, Kecerdasan Buatan (AI/LLM), dan Keamanan Siber (Cyber Security).
-- Saat ini sedang mendalami Python, JavaScript, PHP, MySQL, Linux, Windows, Arduino, serta pengembangan sistem berbasis AI.
-- Selalu bersemangat untuk mempelajari teknologi baru dan menyelesaikan tantangan di dunia digital.
-- Hubungi saya melalui email: rikiteguh.m22@gmail.com atau media sosial yang tertera di bawah.
-- Fakta menarik: saya aktif berbagi konten teknologi dan coding di Instagram & YouTube.
-- Happy coding dan terus berkembang!
+# Hi, I'm Riki Teguh Maulana 👋
+> *Computer Science Student @ Universitas Majalengka*
 
-🌐 Terhubung dengan saya:
-<p align="left"><a href="https://www.facebook.com/profile.php?id=100013588606030" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a><a href="https://www.instagram.com/rikiitm_/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a><a href="https://www.youtube.com/@RikiTM" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a><a href="https://github.com/rikiteguhmaulana/" target="blank"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" height="30" width="30" /></a><a href="https://id.pinterest.com/rikiteguhm/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/pinterest.svg" alt="Pinterest" height="30" width="40" /></a></p>
+Saya adalah pengembang perangkat lunak yang berfokus pada **Pemrograman Web (Full Stack)**, **Artificial Intelligence (AI/LLM)**, dan **Cyber Security**. Selain menulis kode, saya aktif membagikan tutorial teknologi di YouTube dan Instagram.
 
-🛠️ Bahasa & Tools:
-<p align="left"><a href="https://code.visualstudio.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original-wordmark.svg" alt="VSCode" width="40" height="40"/></a><a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a><a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a><a href="https://www.javascript.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a><a href="https://www.microsoft.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/windows11/windows11-original.svg" alt="Windows 11" width="40" height="40"/></a><a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a><a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/></a><a href="https://www.php.net" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/></a><a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a><a href="https://www.canva.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" alt="Canva" width="40" height="40"/></a><a href="https://www.arduino.cc/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/arduino/arduino-original-wordmark.svg" alt="Arduino" width="40" height="40"/></a><a href="https://ubuntu.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" width="40" height="40"/></a></p>
+### 📊 GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=rikiteguhmaulana&show_icons=true&theme=radical&hide_border=true" alt="Riki's Github Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rikiteguhmaulana&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top Languages" height="150" />
+</p>
+
+### 🛠️ Tech Stack
+* **Web Development:** PHP, HTML5, CSS3, JavaScript.
+* **Programming:** Python, MySQL, C++ (Arduino).
+* **System & Tools:** Linux, Windows, VS Code, Canva.
+* **Interests:** AI Systems, IoT Integration, Web Security.
+
+### 🌐 Let's Connect
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rikiteguh.m22@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/rikiitm_/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@RikiTM)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100013588606030)
