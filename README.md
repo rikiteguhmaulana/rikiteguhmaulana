@@ -1,19 +1,25 @@
 # Hi, I'm Riki Teguh Maulana 👋
-> *Computer Science Student @ Universitas Majalengka*
+> *Bachelor of Computer Science (S.Kom.) | IT Staff | Web Developer*
 
-Saya adalah pengembang perangkat lunak yang berfokus pada **Pemrograman Web (Full Stack)**, **Artificial Intelligence (AI/LLM)**, dan **Cyber Security**. Selain menulis kode, saya aktif membagikan tutorial teknologi di YouTube dan Instagram.
+I am a Computer Science graduate from Universitas Majalengka with a strong interest in software development, information technology, and network infrastructure. Currently working as an IT Staff, I am involved in IT operations, technical support, system maintenance, and network infrastructure management.
+
+My technical interests include Full-Stack Web Development, Network Infrastructure, Artificial Intelligence (AI/LLM), and Cybersecurity. I enjoy developing practical software solutions, managing IT infrastructure, exploring emerging technologies, and continuously improving my technical skills.
 
 ### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=rikiteguhmaulana&show_icons=true&theme=radical&hide_border=true" alt="Riki's Github Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rikiteguhmaulana&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top Languages" height="150" />
-</p>
+<p align="left">   <img src="https://github-readme-stats.vercel.app/api?username=rikiteguhmaulana&show_icons=true&theme=radical&hide_border=true" alt="Riki's GitHub Stats" height="150" />   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rikiteguhmaulana&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top Languages" height="150" /> </p>
 
 ### 🛠️ Tech Stack
-* **Web Development:** PHP, HTML5, CSS3, JavaScript.
-* **Programming:** Python, MySQL, C++ (Arduino).
-* **System & Tools:** Linux, Windows, VS Code, Canva.
-* **Interests:** AI Systems, IoT Integration, Web Security.
+Web Development: PHP, Laravel, HTML5, CSS3, JavaScript.
+
+Programming & Data: Python, MySQL, PySpark, C++ (Arduino).
+
+Network Infrastructure: LAN/WAN, TCP/IP, FTTH, Router & Switch Configuration, Network Troubleshooting.
+
+IT Operations: IT Support, Hardware & Software Maintenance, Windows, Linux, Server Administration.
+
+Tools & Technologies: Git, GitHub, VS Code, Microsoft 365.
+
+Areas of Interest: Artificial Intelligence, Large Language Models (LLM), Cybersecurity, IoT, and System Integration.
 
 ### 🌐 Let's Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rikiteguhmaulana/)
