@@ -10,6 +10,7 @@ My technical interests include Full-Stack Web Development, Network Infrastructur
   <img src="./profile/stats.svg" height="180" alt="GitHub Stats" />
   <img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
 </p>
+
 ## 🛠️ Tech Stack
 Web Development: PHP, Laravel, HTML5, CSS3, JavaScript.
 
