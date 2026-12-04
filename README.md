@@ -6,8 +6,10 @@ I am a Computer Science graduate from Universitas Majalengka with a strong inter
 My technical interests include Full-Stack Web Development, Network Infrastructure, Artificial Intelligence (AI/LLM), and Cybersecurity. I enjoy developing practical software solutions, managing IT infrastructure, exploring emerging technologies, and continuously improving my technical skills.
 
 ### 📊 GitHub Stats
-<p align="left">   <img src="https://github-readme-stats.vercel.app/api?username=rikiteguhmaulana&show_icons=true&theme=radical&hide_border=true" alt="Riki's GitHub Stats" height="150" />   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rikiteguhmaulana&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top Languages" height="150" /> </p>
-
+<p align="center">
+  <img src="./profile/stats.svg" height="180" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
+</p>
 ### 🛠️ Tech Stack
 Web Development: PHP, Laravel, HTML5, CSS3, JavaScript.
 
