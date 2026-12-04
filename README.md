@@ -5,7 +5,7 @@ I am a Computer Science graduate from Universitas Majalengka with a strong inter
 
 My technical interests include Full-Stack Web Development, Network Infrastructure, Artificial Intelligence (AI/LLM), and Cybersecurity. I enjoy developing practical software solutions, managing IT infrastructure, exploring emerging technologies, and continuously improving my technical skills.
 
-### 📊 GitHub Stats
+📊 GitHub Stats
 <p align="center">
   <img src="./profile/stats.svg" height="180" alt="GitHub Stats" />
   <img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
